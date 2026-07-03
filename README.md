@@ -35,11 +35,12 @@ procedures:
 ### 2. Set Environment Variables
 
 ```bash
-export PGHOST=localhost
-export PGPORT=5432
-export PGDATABASE=mydb
-export PGUSER=user
-export PGPASSWORD=pass
+export PG_HOST=localhost
+export PG_PORT="5432"
+export PG_DATABASE=mydb
+export PG_USER=user
+export PG_PASSWORD=pass
+export PG_SCHEMA="fatch"
 ```
 
 ### 3. Generate Go Bindings
