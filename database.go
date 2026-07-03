@@ -17,7 +17,7 @@ func NewDBConnection(ctx context.Context) (*pgx.Conn, *TraceError) {
 
 	conn, err := pgx.Connect(ctx, dburl)
 	if err != nil {
-		return nil, NewTraceError("Unable to connect to database", err)
+		return nil, NewTraceError("unable to connect to database", err)
 	}
 
 	return conn, nil
