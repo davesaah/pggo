@@ -1,4 +1,4 @@
-package main
+package errpkg
 
 import "fmt"
 

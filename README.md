@@ -40,7 +40,6 @@ export PG_PORT="5432"
 export PG_DATABASE=mydb
 export PG_USER=user
 export PG_PASSWORD=pass
-export PG_SCHEMA="fatch"
 ```
 
 ### 3. Generate Go Bindings
