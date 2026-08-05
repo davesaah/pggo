@@ -18,12 +18,7 @@ JOIN pg_namespace n ON n.oid = p.pronamespace
 WHERE p.proname = ANY($1);
 `
 
-func GetFunctionsMetaData(
-	ctx context.Context,
-	db *pgx.Conn,
-	functions []string,
-) ([]routines.FunctionSignature, error) {
-
+func GetFunctionsMetaData(ctx context.Context, db *pgx.Conn, functions []string) ([]routines.FunctionSignature, error) {
 	rows, err := db.Query(ctx, getFunctionsMetaDataSQL, functions)
 	if err != nil {
 		return nil, err
